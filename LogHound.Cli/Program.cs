@@ -99,8 +99,6 @@ var findings = detector.Detect(
 
 foreach (var finding in findings)
 {
-    Console.WriteLine(
-        finding.Ip + ": " + finding.Count + " запросов"
-    );
+    Console.WriteLine(inding.Ip + ": " + finding.Count + " запросов");
 }
 return 0;
